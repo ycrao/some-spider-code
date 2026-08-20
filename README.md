@@ -1,3 +1,5 @@
+
+
 some-spider-code
 ----------------
 
@@ -212,5 +214,5 @@ python ask-deep-seek-ai.py
 # ollama 版本 
 # (前置条件已安装 ollama 软件，并下载安装好适合自身电脑的 deepseek-r1 模型）
 # 16G 内存配置电脑推荐安装 7B 版本即可，下载链接 https://ollama.com/library/deepseek-r1:7b
-python ask-deep-seek-ai-by-ollama.py
+python ask-deep-seek-by-ollama.py
 ```
